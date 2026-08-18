@@ -10,5 +10,6 @@ export function useFetchLineItemsQuery(invoiceId: string): UseQueryResult<LineIt
             if (!result.ok) throw new Error(result.error.kind)
             return result.data
         },
+        retry: 1,
     })
 }
